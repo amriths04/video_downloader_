@@ -1,0 +1,20 @@
+# Ignore downloaded media files
+downloads/
+
+# Ignore generated runtime binaries
+internal/runtime/
+
+# Ignore cache directories
+internal/cache/
+
+# Ignore log files
+internal/logs/
+*.log
+
+# Ignore temporary zip downloads
+internal/*.zip
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+desktop.ini
